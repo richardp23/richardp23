@@ -17,6 +17,11 @@ async function build() {
       const css = fs.readFileSync('blend.css','utf8')
       await page.setContent(`<!doctype html><style>${css}</style>
         <body class="${mobile ? 'mobile' : ''}">
+        <svg style="width:0;height:0">
+          <filter id="soft" x="-50%" width="200%">
+            <feGaussianBlur stdDeviation="${width * .044} ${width * .01264}"/>
+          </filter>
+        </svg>
         <img class="extension" src="${scene}"><img class="art" src="${scene}">
         <div></div><svg viewBox="0 0 1200 280">${letters}</svg></body>`)
       await page.evaluate(() => Promise.all([...document.images].map(i => i.decode())))

@@ -1,19 +1,19 @@
 body { margin:0; overflow:hidden; background:#101e38 }
 img, div, svg { position:absolute; right:0; top:0; height:100%; width:100% }
 .extension {
-  width:72%; right:-8%;
-  mask-image:linear-gradient(to right,transparent 15%,black 45%);
-  filter:blur(1.264vw);
+  width:100%; right:-32%;
+  mask-image:linear-gradient(to right,transparent 4%,#000 29%);
+  filter:url(#soft);
 }
 .art {
   width:46.66667%;
-  mask-image:linear-gradient(to right,transparent,#000 22%);
+  mask-image:linear-gradient(to right,transparent,#0001 3%,#0003 6%,#0008 11%,#000d 16%,#000f 22%);
 }
 div {
-  background:linear-gradient(to right,#101e38 35%,rgba(16,30,56,.97) 41%,rgba(16,30,56,.8) 49%,rgba(16,30,56,.47) 56%,rgba(16,30,56,.12) 64%,transparent 70%);
+  background:linear-gradient(to right,#101e38 33%,rgba(16,30,56,.98) 37%,rgba(16,30,56,.9) 41%,rgba(16,30,56,.76) 45%,rgba(16,30,56,.60) 49%,rgba(16,30,56,.47) 53%,rgba(16,30,56,.35) 57%,rgba(16,30,56,.22) 61%,rgba(16,30,56,.086) 65%,rgba(16,30,56,.02) 68%,transparent 70%);
 }
 .mobile .art { object-fit:cover; object-position:right center; width:42.5% }
-.mobile .extension { width:62%; right:-10% }
+.mobile .extension { width:90%; right:-34% }
 .mobile div {
-  background:linear-gradient(to right,#101e38 48%,rgba(16,30,56,.95) 55%,rgba(16,30,56,.6) 61%,rgba(16,30,56,.12) 68%,transparent 73%);
+  background:linear-gradient(to right,#101e38 43%,rgba(16,30,56,.963) 48%,rgba(16,30,56,.82) 53%,rgba(16,30,56,.61) 57%,rgba(16,30,56,.43) 61%,rgba(16,30,56,.235) 65%,rgba(16,30,56,.066) 69%,transparent 73%);
 }

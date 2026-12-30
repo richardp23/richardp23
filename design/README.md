@@ -10,7 +10,13 @@ The starting point was a view from Queens, where I’m from. The bridge gives th
 2. **Choose the viewpoint.** We tried [architectural Midtown](studies/scene1.png), [Midtown with a stronger sunset](studies/scene2.png) and [the Queensboro Bridge](studies/scene3.png). [D4](scene4.png) combines the bridge perspective with quieter silhouettes and fewer lights. The small boat and broken reflections help establish scale. The bridge is a stylized cantilever, with simplified bracing.
 3. **Separate type from art.** We used AI-assisted illustration for the skyline studies, then composed the lettering independently. The [study prompts](studies/prompts.txt) and [D4 art direction](studies/D4-prompt.txt) document the process. The saved PNGs are the source of truth. Generating from the same prompts again will give different results.
 4. **Compare names at profile size.** The [type specimen](studies/specimen.png) puts five serifs beside the same subtitle. [The finalist comparison](studies/comparison.png) records an earlier Lora pass. The current name uses Cormorant Garamond 500 in ivory `#FFFAEE`. The subtitle uses Inter 550 in amber `#FFBA56`. Both sit over navy `#101E38`.
-5. **Soften the join.** In the [previous desktop](studies/before.webp) and [phone](studies/before-mobile.webp) exports the sky began abruptly. The new composition extends a blurred copy of the scene underneath the sharp image. A mask eases in the sharp layer, then a navy gradient protects the type. Only the extension is blurred. The bridge, sun and lettering stay crisp.
+5. **Soften the join.** In the [early desktop](studies/before.webp) and [phone](studies/before-mobile.webp) exports the sky began abruptly. The first blend softened that edge, but the sunset still brightened quickly around the first buildings. The final pass spreads the sky colors farther sideways beneath the sharp skyline. A gradual mask brings the buildings into view while a separate navy gradient keeps the text legible.
+
+### How the fade works
+
+The same illustration appears twice. The lower copy carries the atmosphere. The upper copy preserves the architecture, boat and reflections. In [build.cjs](build.cjs), the SVG Gaussian blur on the lower copy uses 4.4% of the canvas width horizontally and 1.264% vertically. This spreads the sunset along the horizon while keeping the sky and river distinct. The lettering sits above both layers.
+
+In [blend.css](blend.css), the sharp layer fades in over the first 22% of its own width. The navy overlay fades across 33–70% of the desktop canvas and 43–73% on [mobile](../assets/mobile.webp). The extra stops ease the change in brightness. The phone layout holds the navy longer to protect the two-line subtitle.
 
 ## Rebuild the published images
 
@@ -26,7 +32,7 @@ For Chrome set `BROWSER_CHANNEL=chrome` in your shell, or set `BROWSER_PATH` to 
 
 ## Extend the design
 
-- **Blend** — Edit [blend.css](blend.css). Adjust the gradient stops first. Moving the opaque stops left reveals more sunset near the name. Keep the mobile overrides separate because the subtitle wraps. The extension blur scales with the canvas width.
+- **Blend** — Adjust the navy stops first. Check the gap between the period in Jr. and the first rooftops at profile size and enlarged. If a second bright spot appears, shift the lower copy farther right using the negative right offset on `.extension`. Keep the sharp layer anchored and check the phone crop separately.
 - **Artwork** — Replace `scene4.png` with a 2:1 illustration. Keep the strongest landmark toward the right. Check the right-aligned crop on phones. The original earlier scenes are in [studies](studies/).
 - **Lettering** — Edit the strings, sizes or tracking in [lettering.py](lettering.py). The shared 1200 × 280 coordinate system has different baselines for desktop and phone. With Python and uv installed, run the following from this directory.
 
