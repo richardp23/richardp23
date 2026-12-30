@@ -48,6 +48,20 @@ To revisit the original A–D layouts, run `uv run --with fonttools --with uharf
 
 ## Maintain the profile
 
+Use native GitHub disclosures for optional detail. Keep the project link outside the disclosure so readers can open the repository directly. Give each summary a short description of the problem the project solves. Leave blank lines around the Markdown inside the disclosure.
+
+```md
+**[Project name](https://github.com/owner/repository)**
+<details>
+<summary>What the project does</summary>
+
+Describe the approach and your own contribution here.
+
+</details>
+```
+
+Keep the main research finding, output differences, teaching scale and leadership roles visible. Leave out the `open` attribute so each section starts collapsed on desktop and mobile. Test each summary in both states and check that the text wraps at phone width.
+
 The [profile README](../README.md) uses a picture element with a 700 px breakpoint. Keep the fallback image and descriptive alt text. The [local badges](../assets/) are static SVGs, including Shields.io badges with Simple Icons marks. Add a badge only for tools used in substantive work. Keep it around 20 px high, include a text label, and put it beside related tools. Avoid external runtime dependencies.
 
 Keep project descriptions specific about individual contributions, collaboration and forks. Separate professional capabilities from independent results. Check measurements against the linked research release and keep private evidence out of the repository.

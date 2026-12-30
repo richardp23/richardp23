@@ -43,14 +43,23 @@ In my independent research, I study how CPU architecture and inference software 
 
 ### [X3D Inference Research](https://github.com/richardp23/x3d-inference-research)
 
-The Ryzen 9 9950X3D has two CPU chiplets. One has more cache and the other runs at higher clock speeds. I modified `llama.cpp` and GGML to test how chiplet placement and request grouping affect EmbeddingGemma 2 inference.
+I modified `llama.cpp` and GGML to test how CPU placement and request grouping affect EmbeddingGemma 2 inference on a Ryzen 9 9950X3D.
 
-**The same change sped up long inputs and slowed down short ones.** I ran eight requests sequentially and measured the change in mean batch latency relative to a single fused batch of eight on a clean upstream build.
+**The same change sped up long inputs and slowed down short ones.** Processing eight requests sequentially instead of in one fused batch raised latency at 24 tokens and lowered it at 512 tokens on both chiplets. At 24 tokens, the final embedding bytes also differed.
+
+<details>
+<summary>Latency by chiplet, output checks and scheduling results</summary>
+
+One chiplet has more cache and the other runs at higher clock speeds. I compared mean batch latency against a clean upstream build processing all eight requests together.
 
 - **24 tokens** — Latency rose 28.21% on the V-Cache chiplet and 35.99% on the higher-frequency chiplet.
 - **512 tokens** — Latency fell 12.47% and 17.27%, respectively.
 
-The study covers **21,600 historical timing observations** and **216 separate controlled validation timings**. An earlier experiment recorded **1,010 exact-length K/V byte matches**. At 24 tokens, the final embedding bytes differed between execution strategies. In the learned scheduling experiment, all 36 original chiplet decisions came down to a tie-breaker.
+The study covers **21,600 historical timing observations** and **216 separate controlled validation timings**. An earlier experiment recorded **1,010 exact-length K/V byte matches**. Those intermediate matches do not establish final embedding equivalence.
+
+The learned scheduling model tied on all 36 original chiplet decisions, leaving placement to a tie-breaker.
+
+</details>
 
 [Preprint](https://github.com/richardp23/x3d-inference-research/releases/download/v1.0.0/X3D_Preprint_v1.0.0.pdf) · [Release](https://github.com/richardp23/x3d-inference-research/releases/tag/v1.0.0) · [Validation results](https://github.com/richardp23/x3d-inference-research/blob/main/validation/results/summary.csv) · [Scheduling analysis](https://github.com/richardp23/x3d-inference-research/blob/main/analysis/policy/README.md)
 
@@ -58,43 +67,88 @@ The study covers **21,600 historical timing observations** and **216 separate co
 
 ### AI & Agentic Systems
 
-**[GlobalEdge — Master's Capstone PoC](https://github.com/decision-inference-research/globaledge-poc/)**  
-An **agentic retrieval-augmented generation (RAG)** system designed to streamline financial market research for brokers. Built around **n8n**, the system combines **semantic retrieval** of financial news and SEC filings with structured historical market data to generate **citation-grounded** answers to natural-language questions. My contributions span engineering leadership, **agent orchestration**, evaluation infrastructure, **automated regression testing** and end-to-end system validation.
+**[GlobalEdge — Master's Capstone PoC](https://github.com/decision-inference-research/globaledge-poc/)**
+<details>
+<summary>Financial research with answers backed by citations</summary>
 
-**[ShopNest — Decision Inference PoC](https://github.com/decision-inference-research/shopnest-poc/)**  
-An applied AI research project exploring **decision inference** within e-commerce customer support operations. Built using **Python**, **FastAPI** and **n8n**, the system combines **semantic decision-making** with **LLM-powered** ticket summarization and customer response generation. Its architecture incorporates interchangeable decision providers, standardized API contracts, **deterministic grounding safeguards** and **automated evaluation** to investigate the reliability of AI-assisted business decisions.
+The **n8n** workflow combines semantic retrieval over financial news and SEC filings with historical market data to answer brokers’ questions. My contributions include engineering leadership, **agent orchestration**, evaluation infrastructure, automated regression tests and end-to-end validation.
 
-**[GitHunter](https://github.com/richardp23/GitHunter)**  
-An **AI-powered** technical recruitment platform that evaluates candidates against engineering role requirements. I extended the original application to incorporate job descriptions into its **evaluation pipeline**, enabling **role-specific assessment** and weighting of technical skills.
+</details>
+
+**[ShopNest — Decision Inference PoC](https://github.com/decision-inference-research/shopnest-poc/)**
+<details>
+<summary>Testing AI decisions in e-commerce support</summary>
+
+The team used **Python**, **FastAPI** and **n8n** to connect ticket summaries and generated replies to interchangeable decision providers. Standard API contracts, deterministic grounding checks and automated evaluations let us compare how reliably each provider handles support requests.
+
+</details>
+
+**[GitHunter](https://github.com/richardp23/GitHunter)**
+<details>
+<summary>Matching developer skills to job requirements</summary>
+
+I extended this fork to accept job descriptions and changed the evaluation prompt so the model weights technical skills according to the role.
+
+</details>
 
 ### Systems & Application Development
 
-**[VCRTS — Bachelor's Capstone PoC](https://github.com/richardp23/group4-vcrts)**  
-A **distributed computing** proof of concept exploring how parked and idle vehicles could collectively provide computational resources. Built in **Java**, the system simulates vehicle registration, computational job submission and **deadline-aware scheduling** through **concurrent TCP connections** and a centralized **MySQL-backed** controller.
+**[VCRTS — Bachelor's Capstone PoC](https://github.com/richardp23/group4-vcrts)**
+<details>
+<summary>Scheduling work on idle vehicles</summary>
 
-**[Mock Student Information System](https://github.com/richardp23/mock-student-information-system)**  
-A **full-stack** simulation of a university student information system, designed to model the administrative logic behind academic enrollment. Built with **Next.js**, **Node.js**, **TypeScript** and **MySQL**, it implements course registration, **prerequisite validation** and **waitlist management** within a **containerized** environment.
+Our **Java** simulation registers vehicles and schedules jobs against deadlines through concurrent TCP connections and a MySQL-backed controller. As Project Manager and Agile lead, I coordinated the seven-person team and maintained cross-platform build scripts.
 
-**[StormCard Reader](https://github.com/richardp23/stjohns-checkin-app)**  
-An institutional attendance management application designed to streamline student check-in using university identification cards. Built with **Tauri** and **TypeScript**, it validates scanned student IDs against existing Excel rosters and records attendance directly into the original workbook, allowing institutions to retain their existing spreadsheet-based workflows.
+</details>
+
+**[Mock Student Information System](https://github.com/richardp23/mock-student-information-system)**
+<details>
+<summary>Simulating course enrollment and waitlists</summary>
+
+The containerized **Next.js**, **Node.js** and **TypeScript** application uses **MySQL** to track registrations, validate prerequisites and manage waitlists.
+
+</details>
+
+**[StormCard Reader](https://github.com/richardp23/stjohns-checkin-app)**
+<details>
+<summary>Checking student IDs against Excel rosters</summary>
+
+The **Tauri** and **TypeScript** desktop app validates scanned IDs and writes attendance timestamps directly into the original workbook so staff can keep using their existing spreadsheets.
+
+</details>
 
 ### Education & Infrastructure Automation
 
-**[GitStart Lite](https://github.com/richardp23/gitstart-lite)**  
-An interactive educational tool designed to teach **version control** through hands-on experience with real Git repositories. Built entirely in **Bash**, it combines guided lessons, **command validation**, assisted learning modes and **context-aware diagnostics** to help students develop practical Git skills while preventing destructive operations.
+**[GitStart Lite](https://github.com/richardp23/gitstart-lite)**
+<details>
+<summary>Learning Git in a real repository</summary>
 
-**[Panopto Software Updater](https://github.com/richardp23/panopto-software-updater)**  
-An enterprise IT automation tool developed for the Panopto Enterprise video platform. Built in **PowerShell**, it streamlines the maintenance of lecture capture infrastructure by automating version verification, **silent updates**, privilege management and **diagnostic logging** for Panopto Recorder and Remote Recorder across Windows environments.
+I built this **Bash** tutor around guided exercises, command validation and optional assistance. Its diagnostics inspect branch state and remotes to help students understand what to do next.
+
+</details>
+
+**[Panopto Software Updater](https://github.com/richardp23/panopto-software-updater)**
+<details>
+<summary>Keeping Windows lecture recorders up to date</summary>
+
+This **PowerShell** utility checks installed versions of Panopto Recorder and Remote Recorder, handles privilege checks, runs silent updates when needed and logs the results.
+
+</details>
 
 ## Teaching & Leadership
 
-My experience in technical education began as a **student** learning software development. I later returned as a **Teaching Fellow** before becoming **Lead Instructor**, leading a **team of three instructors** responsible for teaching **50+ high school students**. I guided students through JavaScript, version control, APIs and Firebase, helping them progress from programming fundamentals to building and deploying their own web applications.
+I started as a programming student, returned as a **Teaching Fellow** and became **Lead Instructor**, leading a team of three instructors teaching **50+ high school students**.
 
-My interest in technical education also extends into software development itself. I developed **[GitStart Lite](https://github.com/richardp23/gitstart-lite)** to make version control more approachable for students, combining structured instruction with hands-on experience using real engineering tools.
+I've also served as **Agile lead** across academic and professional projects in distributed computing, agentic AI and applied AI research.
 
-Beyond the classroom, I've served as **Agile lead across multiple academic and professional engineering projects**, spanning distributed computing, agentic AI and applied AI research. My responsibilities include translating project objectives into actionable engineering tasks, coordinating parallel development workstreams, reviewing technical contributions, identifying integration risks and establishing clear acceptance criteria.
+<details>
+<summary>What I taught and how I led engineering teams</summary>
 
-I remain an active technical contributor while leading teams, participating directly in software development, testing, debugging and integration.
+**Teaching.** I guided students through JavaScript, version control, APIs and Firebase as they built and deployed their own web applications. I developed [GitStart Lite](https://github.com/richardp23/gitstart-lite) to make Git more approachable through hands-on practice.
+
+**Engineering leadership.** I translated project goals into tasks and acceptance criteria, coordinated parallel development work, reviewed contributions and flagged integration risks. I also wrote, tested, debugged and integrated code alongside the team.
+
+</details>
 
 ## Development Environment
 
