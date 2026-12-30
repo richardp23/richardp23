@@ -21,17 +21,23 @@ In my independent research, I study how CPU architecture and inference software 
 **Languages**  
 ![Python](assets/python.svg) ![C++](assets/cplusplus.svg) ![TypeScript](assets/typescript.svg) ![JavaScript](assets/javascript.svg) ![Java](assets/java.svg) ![SQL](assets/sqlite.svg) ![Bash](assets/gnubash.svg) ![PowerShell](assets/powershell.svg)
 
-**AI, ML & Orchestration**  
-![scikit-learn](assets/scikitlearn.svg) ![llama.cpp](assets/llama.cpp.svg) ![GGML](assets/ggml.svg) ![n8n](assets/n8n.svg)
+**AI & Machine Learning**  
+![scikit-learn](assets/scikitlearn.svg) ![llama.cpp](assets/llama.cpp.svg) ![GGML](assets/ggml.svg)
+
+**AI Integration & Orchestration**  
+![n8n](assets/n8n.svg) ![OpenAI API](assets/openai.svg)
+
+**Scientific Computing & Data Analysis**  
+![NumPy](assets/numpy.svg) ![pandas](assets/pandas.svg) ![SciPy](assets/scipy.svg) ![Matplotlib](assets/matplotlib.svg) ![Jupyter](assets/jupyter.svg) ![librosa](assets/librosa.svg)
 
 **Application Development & Databases**  
-![React](assets/react.svg) ![Next.js](assets/nextdotjs.svg) ![Node.js](assets/nodedotjs.svg) ![FastAPI](assets/fastapi.svg) ![Tauri](assets/tauri.svg) ![MySQL](assets/mysql.svg)
+![React](assets/react.svg) ![Next.js](assets/nextdotjs.svg) ![Node.js](assets/nodedotjs.svg) ![FastAPI](assets/fastapi.svg) ![Tauri](assets/tauri.svg) ![MySQL](assets/mysql.svg) ![Pydantic](assets/pydantic.svg)
 
 **Systems & Infrastructure**  
 ![Linux](assets/linux.svg) ![Windows](assets/windows.svg) ![Docker](assets/docker.svg) ![Proxmox](assets/proxmox.svg)
 
 **Engineering Tools**  
-![Git](assets/git.svg) ![GitHub Actions](assets/githubactions.svg) ![CMake](assets/cmake.svg)
+![Git](assets/git.svg) ![GitHub Actions](assets/githubactions.svg) ![CMake](assets/cmake.svg) ![pytest](assets/pytest.svg)
 
 ## Featured Research
 
