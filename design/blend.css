@@ -1,0 +1,19 @@
+body { margin:0; overflow:hidden; background:#101e38 }
+img, div, svg { position:absolute; right:0; top:0; height:100%; width:100% }
+.extension {
+  width:72%; right:-8%;
+  mask-image:linear-gradient(to right,transparent 15%,black 45%);
+  filter:blur(1.264vw);
+}
+.art {
+  width:46.66667%;
+  mask-image:linear-gradient(to right,transparent,#000 22%);
+}
+div {
+  background:linear-gradient(to right,#101e38 35%,rgba(16,30,56,.97) 41%,rgba(16,30,56,.8) 49%,rgba(16,30,56,.47) 56%,rgba(16,30,56,.12) 64%,transparent 70%);
+}
+.mobile .art { object-fit:cover; object-position:right center; width:42.5% }
+.mobile .extension { width:62%; right:-10% }
+.mobile div {
+  background:linear-gradient(to right,#101e38 48%,rgba(16,30,56,.95) 55%,rgba(16,30,56,.6) 61%,rgba(16,30,56,.12) 68%,transparent 73%);
+}
