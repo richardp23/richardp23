@@ -19,13 +19,13 @@ In my independent research, I study how CPU architecture and inference software 
 ## Technical Toolkit
 
 **Languages**  
-![Python](assets/python.svg) ![C++](assets/cplusplus.svg) ![TypeScript](assets/typescript.svg) ![JavaScript](assets/javascript.svg) ![Java](assets/java.svg) ![SQL](assets/sqlite.svg) ![MySQL](assets/mysql.svg) ![Bash](assets/gnubash.svg) ![PowerShell](assets/powershell.svg)
+![Python](assets/python.svg) ![C++](assets/cplusplus.svg) ![TypeScript](assets/typescript.svg) ![JavaScript](assets/javascript.svg) ![Java](assets/java.svg) ![SQL](assets/sqlite.svg) ![Bash](assets/gnubash.svg) ![PowerShell](assets/powershell.svg)
 
-**AI & Machine Learning**  
+**AI, ML & Orchestration**  
 ![scikit-learn](assets/scikitlearn.svg) ![llama.cpp](assets/llama.cpp.svg) ![GGML](assets/ggml.svg) ![n8n](assets/n8n.svg)
 
-**Application Development**  
-![React](assets/react.svg) ![Next.js](assets/nextdotjs.svg) ![Node.js](assets/nodedotjs.svg) ![FastAPI](assets/fastapi.svg) ![Tauri](assets/tauri.svg)
+**Application Development & Databases**  
+![React](assets/react.svg) ![Next.js](assets/nextdotjs.svg) ![Node.js](assets/nodedotjs.svg) ![FastAPI](assets/fastapi.svg) ![Tauri](assets/tauri.svg) ![MySQL](assets/mysql.svg)
 
 **Systems & Infrastructure**  
 ![Linux](assets/linux.svg) ![Windows](assets/windows.svg) ![Docker](assets/docker.svg) ![Proxmox](assets/proxmox.svg)
@@ -82,7 +82,7 @@ An enterprise IT automation tool developed for the Panopto Enterprise video plat
 
 ## Teaching & Leadership
 
-My experience in technical education began as a **student** learning software development. I later returned as a **Teaching Fellow** before becoming **Lead Instructor**, leading a team of three instructors responsible for teaching 50+ high school students. I guided students through JavaScript, version control, APIs and Firebase, helping them progress from programming fundamentals to building and deploying their own web applications.
+My experience in technical education began as a **student** learning software development. I later returned as a **Teaching Fellow** before becoming **Lead Instructor**, leading a **team of three instructors** responsible for teaching **50+ high school students**. I guided students through JavaScript, version control, APIs and Firebase, helping them progress from programming fundamentals to building and deploying their own web applications.
 
 My interest in technical education also extends into software development itself. I developed **[GitStart Lite](https://github.com/richardp23/gitstart-lite)** to make version control more approachable for students, combining structured instruction with hands-on experience using real engineering tools.
 
