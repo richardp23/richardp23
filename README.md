@@ -43,31 +43,45 @@ The study covers **21,600 historical timing observations** and **216 separate co
 
 ## Selected Engineering Projects
 
-**[GitStart Lite](https://github.com/richardp23/gitstart-lite)**  
-An interactive Git tutor that teaches in a real local repository. Its diagnostics inspect the current branch, remotes and unpushed commits.
+### AI & Agentic Systems
 
-**[StormCard Reader](https://github.com/richardp23/stjohns-checkin-app)**  
-A Tauri desktop app that checks scanned IDs against an Excel roster and writes attendance timestamps directly into the original workbook.
+**[GlobalEdge — Master's Capstone PoC](https://github.com/decision-inference-research/globaledge-poc/)**  
+An agentic retrieval-augmented generation (RAG) system designed to streamline financial market research for brokers. Built around n8n, the system combines semantic retrieval of financial news and SEC filings with structured historical market data to generate citation-grounded answers to natural-language questions. My contributions span engineering leadership, agent orchestration, evaluation infrastructure, automated regression testing and end-to-end system validation.
+
+**[ShopNest — Decision Inference PoC](https://github.com/decision-inference-research/shopnest-poc/)**  
+An applied AI research project exploring decision inference within e-commerce customer support operations. Built using Python, FastAPI and n8n, the system combines semantic decision-making with LLM-powered ticket summarization and customer response generation. Its architecture incorporates interchangeable decision providers, standardized API contracts, deterministic grounding safeguards and automated evaluation to investigate the reliability of AI-assisted business decisions.
 
 **[GitHunter](https://github.com/richardp23/GitHunter)**  
-In this fork, I added job descriptions to the interface and updated the Node.js backend so the prompt asks the model to weight skills by role.
+An AI-powered technical recruitment platform that evaluates candidates against engineering role requirements. I extended the original application to incorporate job descriptions into its evaluation pipeline, enabling role-specific assessment and weighting of technical skills.
 
-**[L Lang ↔ Gödel Encoder/Decoder](https://github.com/richardp23/l_lang-godel-encoder)**  
-I built the React and TypeScript interface for this collaborative course project. Jacob Montufar’s Python encoder runs locally in the browser through Pyodide.
+### Systems & Application Development
+
+**[VCRTS — Bachelor's Capstone PoC](https://github.com/richardp23/group4-vcrts)**  
+A distributed computing proof of concept exploring how parked and idle vehicles could collectively provide computational resources. Built in Java, the system simulates vehicle registration, computational job submission and deadline-aware scheduling through concurrent TCP connections and a centralized MySQL-backed controller.
+
+**[Mock Student Information System](https://github.com/richardp23/mock-student-information-system)**  
+A full-stack simulation of a university student information system, designed to model the administrative logic behind academic enrollment. Built with Next.js, Node.js, TypeScript and MySQL, it implements course registration, prerequisite validation and waitlist management within a containerized environment.
+
+**[StormCard Reader](https://github.com/richardp23/stjohns-checkin-app)**  
+An institutional attendance management application designed to streamline student check-in using university identification cards. Built with Tauri and TypeScript, it validates scanned student IDs against existing Excel rosters and records attendance directly into the original workbook, allowing institutions to retain their existing spreadsheet-based workflows.
+
+### Education & Infrastructure Automation
+
+**[GitStart Lite](https://github.com/richardp23/gitstart-lite)**  
+An interactive educational tool designed to teach version control through hands-on experience with real Git repositories. Built entirely in Bash, it combines guided lessons, command validation, assisted learning modes and context-aware diagnostics to help students develop practical Git skills while preventing destructive operations.
 
 **[Panopto Software Updater](https://github.com/richardp23/panopto-software-updater)**  
-A PowerShell utility that compares installed recorder versions with a target version, runs silent updates when needed and logs the results.
-
-**[Roblox Morph Autorigger](https://github.com/richardp23/roblox-morph-autorigger)**  
-A batch rigging tool for R15 characters. It transfers limb meshes from a template and aligns their positions while preserving each mesh’s orientation.
+An enterprise IT automation tool developed for the Panopto Enterprise video platform. Built in PowerShell, it streamlines the maintenance of lecture capture infrastructure by automating version verification, silent updates, privilege management and diagnostic logging for Panopto Recorder and Remote Recorder across Windows environments.
 
 ## Teaching & Leadership
 
-I began learning software development as a student, returned as a Teaching Fellow, and eventually became **Lead Instructor**. I led a team of three instructors teaching 50+ high school students, guiding them through JavaScript, Git, APIs and Firebase as they built and deployed their own web applications.
+My experience in technical education began as a student learning software development. I later returned as a Teaching Fellow before becoming **Lead Instructor**, leading a team of three instructors responsible for teaching 50+ high school students. I guided students through JavaScript, version control, APIs and Firebase, helping them progress from programming fundamentals to building and deploying their own web applications.
 
-Beyond the classroom, I’ve served as **Agile lead across multiple academic and professional engineering projects**, including AI proofs of concept. I coordinated development, reviewed contributions and managed technical integration.
+My interest in technical education also extends into software development itself. I developed **[GitStart Lite](https://github.com/richardp23/gitstart-lite)** to make version control more approachable for students, combining structured instruction with hands-on experience using real engineering tools.
 
-As **Project Manager and Agile lead** for [VCRTS](https://github.com/richardp23/group4-vcrts), my undergraduate capstone, I led a seven-person team developing a Java simulation of distributed computing across idle vehicles. I coordinated development and branch integration and managed cross-platform build tooling.
+Beyond the classroom, I've served as **Agile lead across multiple academic and professional engineering projects**, spanning distributed computing, agentic AI and applied AI research. My responsibilities include translating project objectives into actionable engineering tasks, coordinating parallel development workstreams, reviewing technical contributions, identifying integration risks and establishing clear acceptance criteria.
+
+I remain an active technical contributor while leading teams, participating directly in software development, testing, debugging and integration.
 
 ## Development Environment
 
