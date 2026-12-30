@@ -63,9 +63,11 @@ A batch rigging tool for R15 characters. It transfers limb meshes from a templat
 
 ## Teaching & Leadership
 
-I learned web development in the same program where I eventually became **Lead Instructor**. I returned as a Teaching Fellow, then led a team of three instructors teaching **50+ high school students**. We guided students through JavaScript, Git, APIs and Firebase as they built and deployed their own web apps.
+I began learning software development as a student, returned as a Teaching Fellow, and eventually became **Lead Instructor**. I led a team of three instructors teaching 50+ high school students, guiding them through JavaScript, Git, APIs and Firebase as they built and deployed their own web applications.
 
-I've served as **Agile lead** on academic software projects and professional AI proofs of concept. I reviewed teammates’ changes, flagged issues before merge and coordinated integration. As **Project Manager** for [VCRTS](https://github.com/richardp23/group4-vcrts), I led a seven-person capstone team building a Java simulation of distributed computing across idle vehicles. I maintained our cross-platform build scripts.
+Beyond the classroom, I’ve served as **Agile lead across multiple academic and professional engineering projects**, including AI proofs of concept. I coordinated development, reviewed contributions and managed technical integration.
+
+As **Project Manager and Agile lead** for [VCRTS](https://github.com/richardp23/group4-vcrts), my undergraduate capstone, I led a seven-person team developing a Java simulation of distributed computing across idle vehicles. I coordinated development and branch integration and managed cross-platform build tooling.
 
 ## Development Environment
 
